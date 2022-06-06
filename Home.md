@@ -1,3 +1,3 @@
-Welcome to the odoo-development-docs wiki!
+Welcome to the wiki of Odoo Developments Docs for Ubuntu 18.04
 
-This wiki is intended to provide developers with basic guidelines to integrate with Odoo 14 and Ubuntu 18.04 smoothly and efficiently.
+This wiki consists of a series of steps and key information for Odoo developers.
